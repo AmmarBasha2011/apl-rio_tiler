@@ -1,20 +1,20 @@
 {
-  "name": "rio_tiler",
-  "package": "rio-tiler",
-  "version": "1.0.0",
-  "title": "مكتبة rio_tiler — مكتبة rio_tiler للغة APL للغة APL",
-  "description": "مكتبة rio_tiler للغة APL. كلمات عربية للغة APL تلف حزمة rio_tiler.",
-  "entry": "rio_tiler_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rio-tiler"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rio_tiler"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rio_tiler"
+ "name": "rio_tiler",
+ "package": "rio-tiler",
+ "version": "1.0.0",
+ "title": "مكتبة rio_tiler للغة APL",
+ "description": "مكتبة rio_tiler للغة APL. كلمات عربية للغة APL تلف حزمة rio_tiler.",
+ "entry": "rio_tiler_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rio-tiler"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rio_tiler"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rio_tiler"
 }
